@@ -7783,6 +7783,7 @@ race translateEditorAdvancedPrzedmioty
 		ART_RPG_GOLD100 
 		ART_RPG_GOLD10 
 		ART_RPG_GOLD1
+		ART_RPG_GOLD1
 		subgroup translateLosoweZloto
 		{
 			ART_RPG_GOLD500 
